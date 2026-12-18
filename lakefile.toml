@@ -1,0 +1,38 @@
+name = "QtKostka"
+version = "1.0.0"
+license = "Apache-2.0"
+keywords = ["math", "symmetric-functions", "macdonald-polynomials", "tableaux", "hecke-algebras"]
+defaultTargets = ["SymmetricFunctions", "Papers", "QtKostka", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "SymmetricFunctions"
+globs = ["SymmetricFunctions.+"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Papers"
+globs = ["Papers.QtKostka.+"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "QtKostka"
+globs = ["QtKostka.+"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Challenge"
+srcDir = "comparator"
+
+[[lean_lib]]
+name = "Solution"
+srcDir = "comparator"
+leanOptions = { warningAsError = true }

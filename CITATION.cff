@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this formalization and credit the authors of the manuscript."
+type: software
+title: "A combinatorial formula for modified (q,t)-Kostka polynomials"
+version: "1.0.0"
+license: Apache-2.0
+authors:
+  - family-names: "Gu"
+    given-names: "Feng"
+    affiliation: "Center for Combinatorics, LPMC, Nankai University, Tianjin 300071, P. R. China"
+    email: "fgu@mail.nankai.edu.cn"
+  - family-names: "Guo"
+    given-names: "Peter L."
+    affiliation: "Center for Combinatorics, LPMC, Nankai University, Tianjin 300071, P. R. China"
+    email: "lguo@nankai.edu.cn"
+  - family-names: "Qiu"
+    given-names: "Dun"
+    affiliation: "Center for Combinatorics, LPMC, Nankai University, Tianjin 300071, P. R. China"
+    email: "qiudun@nankai.edu.cn"
+  - family-names: "Zhang"
+    given-names: "Minhao"
+    affiliation: "Center for Combinatorics, LPMC, Nankai University, Tianjin 300071, P. R. China"
+    email: "carpentercheungmath@gmail.com"

@@ -1,0 +1,36 @@
+module
+
+public import Papers.QtKostka.MixedFibers
+import Mathlib.Tactic.FinCases
+
+/-!
+# Content table for (1,1)
+
+Entries are zero-based. Each displayed position list is read in decreasing
+standard order. The last vector gives one possible refinement.
+-/
+
+@[expose] public section
+
+namespace LeanSF.QtKostka
+
+open YoungDiagram
+open scoped Matrix
+
+/-- Words of content (1,1), positions and refinements. -/
+def entries11 : List (TableEntry 2 2) :=
+  [(![1,0],![0,1],![1,0]),
+   (![0,1],![1,0],![0,1])]
+
+/-- Exact multiplicities, uniqueness and the multinomial count. -/
+theorem entries11_full : FullTable (![1,1] : Fin 2 → ℕ) entries11 := by
+  refine ⟨?_,?_,?_,?_⟩
+  · unfold IsWeakComposition
+    decide
+  · unfold HasContent
+    apply everyEntry
+    decide
+  · decide
+  · decide
+
+end LeanSF.QtKostka

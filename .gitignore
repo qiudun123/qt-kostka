@@ -1,0 +1,12 @@
+/.lake/
+/.verification/
+/build/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.trace
+*.log
+*.zip
+*.bundle
+.DS_Store

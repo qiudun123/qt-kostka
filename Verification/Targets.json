@@ -1,0 +1,385 @@
+{
+  "format": "paper_targets_v1",
+  "targets": [
+    {
+      "id": "qt-kostka-1-1",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Theorem 1.1 (thm:main)",
+      "theorem": "LeanSF.QtKostka.oddFormula",
+      "type": "LeanSF.QtKostka.OddFormula",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-1-2",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Corollary 1.2 (cor:positivity)",
+      "theorem": "LeanSF.QtKostka.kostkaPositivity",
+      "type": "LeanSF.QtKostka.KostkaPositivity",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-1-10",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Theorem 1.10 = Theorem 6.3 (thm:tableau-bijection)",
+      "theorem": "LeanSF.QtKostka.tableauBijection",
+      "type": "LeanSF.QtKostka.TableauBijection",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-1-11",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Theorem 1.11 (thm:tableau-formula)",
+      "theorem": "LeanSF.QtKostka.tableauFormula",
+      "type": "LeanSF.QtKostka.TableauFormula",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-2-10",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 2.10 (lem:standardization)",
+      "theorem": "LeanSF.QtKostka.standardizationLemma",
+      "type": "LeanSF.QtKostka.StandardizationLemma",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-2-12",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Theorem 2.12 (thm:refined)",
+      "theorem": "LeanSF.QtKostka.refinedSchur",
+      "type": "LeanSF.QtKostka.RefinedSchur",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-3-1",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 3.1 (lem:field)",
+      "module": "Papers.QtKostka.Main",
+      "theorem": "LeanSF.QtKostka.colorFieldLemma",
+      "type": "LeanSF.QtKostka.ColorFieldLemma",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-3-3",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 3.3 (lem:first-positions)",
+      "module": "Papers.QtKostka.Main",
+      "theorem": "LeanSF.QtKostka.firstPositionsLemma",
+      "type": "LeanSF.QtKostka.FirstPositionsLemma",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-3-7",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Theorem 3.7 (thm:first-positions)",
+      "theorem": "LeanSF.QtKostka.fiberFirst",
+      "type": "LeanSF.QtKostka.FiberFirst",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-3-8",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 3.8 (lem:global-orthogonality)",
+      "theorem": "LeanSF.QtKostka.orbitOrthogonality",
+      "type": "LeanSF.QtKostka.OrbitOrthogonality",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-3-9",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Corollary 3.9 (cor:FG)",
+      "theorem": "LeanSF.QtKostka.fiberOrthogonality",
+      "type": "LeanSF.QtKostka.FiberOrthogonality",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-3-9-1",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Claim 3.9.1 (clm:FG-switch)",
+      "theorem": "LeanSF.QtKostka.switchClaim",
+      "type": "LeanSF.QtKostka.SwitchClaim",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-4-3",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Proposition 4.3 (prop:hecke-actions)",
+      "theorem": "LeanSF.QtKostka.heckeActions",
+      "type": "LeanSF.QtKostka.HeckeActions",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-4-5",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 4.5 (lem:lift-invariants)",
+      "theorem": "LeanSF.QtKostka.liftInvariants",
+      "type": "LeanSF.QtKostka.LiftInvariants",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-4-6",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 4.6 (lem:refinement-values)",
+      "theorem": "LeanSF.QtKostka.refinementValues",
+      "type": "LeanSF.QtKostka.RefinementValues",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-4-7",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 4.7 (lem:first-refinement)",
+      "theorem": "LeanSF.QtKostka.firstRefinement",
+      "type": "LeanSF.QtKostka.FirstRefinementLemma",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-4-8",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Theorem 4.8 (thm:block-basis)",
+      "theorem": "LeanSF.QtKostka.blockBasis",
+      "type": "LeanSF.QtKostka.BlockBasis",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-4-9",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Corollary 4.9 (cor:degree-distribution)",
+      "theorem": "LeanSF.QtKostka.degreeDistribution",
+      "type": "LeanSF.QtKostka.DegreeDistribution",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-4-11",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 4.11 (lem:frobenius-invariants)",
+      "theorem": "LeanSF.QtKostka.frobeniusInvariants",
+      "type": "LeanSF.QtKostka.FrobeniusInvariants",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-4-12",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Theorem 4.12 (thm:refined-frobenius)",
+      "theorem": "LeanSF.QtKostka.stableRefinedFrobenius",
+      "type": "LeanSF.QtKostka.StableRefinedFrobenius",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-5-1",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 5.1 (lem:increasing-blocks)",
+      "theorem": "LeanSF.QtKostka.increasingBlocks",
+      "type": "LeanSF.QtKostka.IncreasingBlocks",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-5-2",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 5.2 (lem:two-kostka)",
+      "theorem": "LeanSF.QtKostka.twoKostka",
+      "type": "LeanSF.QtKostka.TwoKostka",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-5-4",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Theorem 5.4 (thm:rank)",
+      "theorem": "LeanSF.QtKostka.sortingRanks",
+      "type": "LeanSF.QtKostka.SortingRanks",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-5-4-1",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Claim 5.4.1",
+      "theorem": "LeanSF.QtKostka.sortingClaim",
+      "type": "LeanSF.QtKostka.SortingClaim",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-5-6",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 5.6 (lem:L-annihilator)",
+      "theorem": "LeanSF.QtKostka.lowerAnnihilator",
+      "type": "LeanSF.QtKostka.LowerAnnihilator",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-5-7",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Theorem 5.7 (thm:rank-difference)",
+      "theorem": "LeanSF.QtKostka.rankDifference",
+      "type": "LeanSF.QtKostka.RankDifference",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-5-9",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 5.9 (lem:color-value)",
+      "theorem": "LeanSF.QtKostka.incidenceParity",
+      "type": "LeanSF.QtKostka.IncidenceParity",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-5-10",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 5.10 (lem:higher-flags)",
+      "theorem": "LeanSF.QtKostka.higherFlagLemma",
+      "type": "LeanSF.QtKostka.HigherFlagLemma",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-5-11",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 5.11 (lem:output-values)",
+      "theorem": "LeanSF.QtKostka.outputValueLemma",
+      "type": "LeanSF.QtKostka.OutputValueLemma",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-6-1",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma 6.1 (lem:cocharge-odd)",
+      "theorem": "LeanSF.QtKostka.cochargeOdd",
+      "type": "LeanSF.QtKostka.CochargeOdd",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-6-2",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Proposition 6.2 (prop:tableau-lists)",
+      "theorem": "LeanSF.QtKostka.tableauLists",
+      "type": "LeanSF.QtKostka.TableauLists",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-a-1",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Proposition A.1 (prop:separating)",
+      "theorem": "LeanSF.QtKostka.separating",
+      "type": "LeanSF.QtKostka.Separating",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-a-3",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma A.3 (lem:append)",
+      "theorem": "LeanSF.QtKostka.appendLemma",
+      "type": "LeanSF.QtKostka.AppendLemma",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-a-4",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma A.4 (lem:first-basis)",
+      "theorem": "LeanSF.QtKostka.firstBasis",
+      "type": "LeanSF.QtKostka.FirstBasis",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-a-5",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma A.5 (lem:interchange)",
+      "theorem": "LeanSF.QtKostka.interchange",
+      "type": "LeanSF.QtKostka.Interchange",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-a-6",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma A.6 (lem:word-interpolation)",
+      "theorem": "LeanSF.QtKostka.wordInterpolation",
+      "type": "LeanSF.QtKostka.WordInterpolation",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-a-9",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma A.9 (lem:word-degree)",
+      "theorem": "LeanSF.QtKostka.wordDegreeLemma",
+      "type": "LeanSF.QtKostka.WordDegreeLemma",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    },
+    {
+      "id": "qt-kostka-a-10",
+      "state": "PROVED",
+      "paper": "QtKostka",
+      "reference": "Lemma A.10 (lem:earlier-words)",
+      "theorem": "LeanSF.QtKostka.earlierConstruction",
+      "type": "LeanSF.QtKostka.EarlierConstruction",
+      "module": "Papers.QtKostka.Main",
+      "check_file": "Verification/QtKostkaBaseline.lean"
+    }
+  ]
+}

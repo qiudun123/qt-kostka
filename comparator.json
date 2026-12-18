@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "QtKostka.Challenge.powers_exist",
+    "QtKostka.Challenge.substitutions_exist",
+    "QtKostka.Challenge.modified_exists_unique",
+    "QtKostka.Challenge.column_exists_unique",
+    "QtKostka.Challenge.hhl_identity",
+    "QtKostka.Challenge.odd_formula",
+    "QtKostka.Challenge.positivity",
+    "QtKostka.Challenge.deletion_exact",
+    "QtKostka.Challenge.ranks_valid",
+    "QtKostka.Challenge.tableau_bijection",
+    "QtKostka.Challenge.tableau_formula",
+    "QtKostka.Challenge.refined_schur",
+    "QtKostka.Challenge.printed_branch"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

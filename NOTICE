@@ -1,0 +1,14 @@
+Modified (q,t)-Kostka polynomials
+Copyright 2026 Dun Qiu and contributors
+Licensed under the Apache License, Version 2.0.
+
+Manuscript authors: Feng Gu, Peter L. Guo, Dun Qiu and Minhao Zhang.
+Center for Combinatorics, LPMC, Nankai University, Tianjin 300071, P. R. China
+
+Dun Qiu developed the LeanSF library with OpenAI Codex. This distribution
+includes the symmetric function library, the paper-specific Lean proofs,
+the independent comparison specification and the verification tools.
+OpenAI Codex assisted with the formalization, checks and documentation.
+
+Lake dependencies are obtained separately under their respective licenses.
+See docs/DEPENDENCIES.md. The manuscript is outside this distribution.
